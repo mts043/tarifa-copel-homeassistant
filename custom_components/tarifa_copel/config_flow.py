@@ -12,7 +12,6 @@ import voluptuous as vol
 
 from homeassistant import config_entries
 from homeassistant.core import callback
-from homeassistant.helpers import selector
 
 from .const import (
     CONF_API_BASE_URL,
@@ -45,12 +44,7 @@ from .const import (
 
 
 def _numero(minimo=0, maximo=None, passo=0.0001):
-    return selector.NumberSelector(
-        selector.NumberSelectorConfig(
-            min=minimo, max=maximo, step=passo,
-            mode=selector.NumberSelectorMode.BOX,
-        )
-    )
+    return vol.All(vol.Coerce(float), vol.Range(min=minimo, max=maximo))
 
 
 def esquema(valores: dict) -> vol.Schema:
