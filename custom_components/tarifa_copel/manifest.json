@@ -1,7 +1,7 @@
 {
   "domain": "tarifa_copel",
   "name": "Tarifa Copel",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "documentation": "https://github.com/mts043/tarifa-copel-homeassistant",
   "iot_class": "cloud_polling",
   "config_flow": true,
@@ -9,5 +9,6 @@
     "@mts043"
   ],
   "requirements": [],
-  "issue_tracker": "https://github.com/mts043/tarifa-copel-homeassistant/issues"
+  "issue_tracker": "https://github.com/mts043/tarifa-copel-homeassistant/issues",
+  "integration_type": "service"
 }
