@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tarifa Copel",
+        "description": "Tarifa residencial real da ANEEL + bandeira do mês, com impostos da sua fatura. Os padrões já servem para Copel B1 Residencial; ajuste se precisar. Multiplicador 0 = automático (calibrado pela fatura).",
+        "data": {
+          "sig_agente": "Distribuidora (SigAgente na ANEEL)",
+          "subgrupo": "Subgrupo tarifário",
+          "modalidade": "Modalidade tarifária",
+          "icms": "ICMS (%)",
+          "pis": "PIS (%)",
+          "cofins": "COFINS (%)",
+          "multiplicador": "Multiplicador de impostos (0 = automático)",
+          "iluminacao_publica": "Iluminação pública (R$/mês, fixo)",
+          "intervalo_horas": "Intervalo de atualização (horas)",
+          "api_base_url": "URL base da API da ANEEL (fonte)",
+          "resource_bandeira": "resource_id da bandeira (fonte)",
+          "resource_tarifa": "resource_id da tarifa (fonte)"
+        }
+      }
+    },
+    "abort": { "already_configured": "A Tarifa Copel já está configurada." }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ajustes da Tarifa Copel",
+        "description": "Ajuste impostos, intervalo e as fontes da ANEEL (URL/resource_id) se os endereços mudarem.",
+        "data": {
+          "sig_agente": "Distribuidora (SigAgente na ANEEL)",
+          "subgrupo": "Subgrupo tarifário",
+          "modalidade": "Modalidade tarifária",
+          "icms": "ICMS (%)",
+          "pis": "PIS (%)",
+          "cofins": "COFINS (%)",
+          "multiplicador": "Multiplicador de impostos (0 = automático)",
+          "iluminacao_publica": "Iluminação pública (R$/mês, fixo)",
+          "intervalo_horas": "Intervalo de atualização (horas)",
+          "api_base_url": "URL base da API da ANEEL (fonte)",
+          "resource_bandeira": "resource_id da bandeira (fonte)",
+          "resource_tarifa": "resource_id da tarifa (fonte)"
+        }
+      }
+    }
+  }
+}

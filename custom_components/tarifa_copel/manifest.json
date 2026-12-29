@@ -1,0 +1,10 @@
+{
+  "domain": "tarifa_copel",
+  "name": "Tarifa Copel",
+  "version": "1.0.0",
+  "documentation": "https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias",
+  "iot_class": "cloud_polling",
+  "config_flow": true,
+  "codeowners": [],
+  "requirements": []
+}
