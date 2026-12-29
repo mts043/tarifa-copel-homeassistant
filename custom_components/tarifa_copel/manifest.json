@@ -1,10 +1,13 @@
 {
   "domain": "tarifa_copel",
   "name": "Tarifa Copel",
-  "version": "1.0.0",
-  "documentation": "https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias",
+  "version": "1.0.1",
+  "documentation": "https://github.com/mts043/tarifa-copel-homeassistant",
   "iot_class": "cloud_polling",
   "config_flow": true,
-  "codeowners": [],
-  "requirements": []
+  "codeowners": [
+    "@mts043"
+  ],
+  "requirements": [],
+  "issue_tracker": "https://github.com/mts043/tarifa-copel-homeassistant/issues"
 }
